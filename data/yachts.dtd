@@ -1,0 +1,12 @@
+<!ELEMENT yachts (yacht*)>
+<!ELEMENT yacht (id,name,type,hullMaterial,length,width,enginePower,maxSpeed,productionDate,price)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT type (#PCDATA)>
+<!ELEMENT hullMaterial (#PCDATA)>
+<!ELEMENT length (#PCDATA)>
+<!ELEMENT width (#PCDATA)>
+<!ELEMENT enginePower (#PCDATA)>
+<!ELEMENT maxSpeed (#PCDATA)>
+<!ELEMENT productionDate (#PCDATA)>
+<!ELEMENT price (#PCDATA)>

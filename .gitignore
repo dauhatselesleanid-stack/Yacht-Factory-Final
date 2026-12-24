@@ -1,0 +1,7 @@
+target/
+.DS_Store
+.idea/
+data/password.dat
+data/*.enc
+data/*.tmp.*
+data/errors.log
